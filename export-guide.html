@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to export your chart for the parity check</title>
+<style>
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; color: #1b1b1b; margin: 0; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 24px; }
+h1 { font-size: 24px; margin: 0 0 12px; }
+h2 { font-size: 18px; margin: 28px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #cccccc; }
+h3 { font-size: 15px; margin: 20px 0 6px; }
+p, li { line-height: 20px; }
+table { border-collapse: collapse; margin: 8px 0 16px; }
+th, td { border: 1px solid #bbbbbb; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { font-family: Consolas, "Courier New", monospace; font-size: 12px; word-break: break-all; }
+a { color: #0b57a4; }
+img { max-width: 100%; border: 1px solid #cccccc; }
+@page { size: A4; margin: 12mm; }
+</style>
+</head>
+<body>
+<main>
+<h1>How to export your chart for the parity check</h1>
+<p>This takes about 5 minutes per chart. You make two exports: the same script on two charts, such as two symbols or two timeframes. You need TradingView Plus, Premium or Ultimate, because chart export isn't available on lower plans.</p>
+<h2>Before you start</h2>
+<ul>
+<li>You have the text we sent: your script with a few lines added at the end. The added lines only plot values for the check (named <code>REF_...</code>); they don't change what your script calculates.</li>
+<li>Pick an intraday timeframe from 1 minute to 4 hours. Daily and higher timeframes can't be checked.</li>
+<li>Use normal candles, not Heikin Ashi or Renko.</li>
+</ul>
+<h2>1. Set the chart time zone to UTC</h2>
+<p>Click the time zone at the bottom right of the chart and choose <strong>UTC</strong>.</p>
+<p><strong>Screenshot to come:</strong> The time zone menu at the bottom right of the chart, with UTC selected.</p>
+<h2>2. Add the script we sent</h2>
+<p>1. Remove every other indicator and strategy from the chart. The export holds every script's plots, so another script would mix its columns in. 2. Open the <strong>Pine Editor</strong>, create a new script, select everything in it and paste the whole text we sent. 3. Click <strong>Save</strong>, then <strong>Add to chart</strong>. 4. Don't change the script's inputs: the check runs with its default inputs.</p>
+<p><strong>Screenshot to come:</strong> The Pine Editor with the pasted script and the Add to chart button.</p>
+<p>For a strategy, also open the strategy's <strong>Settings</strong>, then <strong>Properties</strong>, and keep the defaults: Script execution "On bar close", Bar detalization "Default", Order execution delay "One tick" and Limit order execution "Requested price".</p>
+<h2>3. Load the whole history</h2>
+<p>Press <strong>Alt+G</strong>, enter an early date such as 2000-01-01, and click <strong>Go to</strong>. Wait until no more bars load. Then go straight to step 4, without scrolling back to the latest bar.</p>
+<p><strong>Screenshot to come:</strong> The Go to dialog with an early date.</p>
+<h2>4. Export the chart data</h2>
+<p>Open the menu next to the layout name at the top right, choose <strong>Export chart data…</strong>, set <strong>Time format</strong> to <strong>UNIX timestamp</strong>, and click <strong>Export</strong>.</p>
+<p><strong>Screenshot to come:</strong> The Export chart data dialog with UNIX timestamp selected.</p>
+<p>For a strategy, also open the <strong>Strategy Tester</strong> panel, go to <strong>List of Trades</strong>, and download it as a CSV file.</p>
+<h2>5. Repeat on the second chart, then send the files</h2>
+<p>Change the symbol or the timeframe, repeat steps 3 and 4, and send us both files (and both trade lists for a strategy). Tell us which file is which chart.</p>
+<h2>What happens to your files</h2>
+<p>We use your exports only for your order. The report holds labels, counts, differences and file hashes, never your prices, and we delete your files once you accept the delivery. The report checks values, signals and positions; how your broker fills orders is outside it, so every report says <strong>EXECUTION NOT VERIFIED</strong>.</p>
+</main>
+</body>
+</html>

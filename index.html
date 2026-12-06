@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PineBridge sample reports</title>
+<style>
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; color: #1b1b1b; margin: 0; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 24px; }
+h1 { font-size: 24px; margin: 0 0 12px; }
+h2 { font-size: 18px; margin: 28px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #cccccc; }
+h3 { font-size: 15px; margin: 20px 0 6px; }
+p, li { line-height: 20px; }
+table { border-collapse: collapse; margin: 8px 0 16px; }
+th, td { border: 1px solid #bbbbbb; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { font-family: Consolas, "Courier New", monospace; font-size: 12px; word-break: break-all; }
+a { color: #0b57a4; }
+img { max-width: 100%; border: 1px solid #cccccc; }
+@page { size: A4; margin: 12mm; }
+</style>
+</head>
+<body>
+<main>
+<h1>PineBridge sample reports</h1>
+<p>Each port below is an open-source TradingView Pine Script indicator, translated to MQL5 for MetaTrader 5. The port and the original script ran on the same price bars, and a deterministic comparator compared their outputs on every bar. The reports hold labels, counts, differences and hashes, never prices.</p>
+<p><strong>EXECUTION NOT VERIFIED</strong> in every report: fills, spread, slippage, commission and profit are not certified.</p>
+<p>How a customer exports a chart for the check, in about 5 minutes: <a href="export-guide.html">the export guide</a>.</p>
+<h2>Zero-Lag MA Trend Levels [ChartPrime]</h2>
+<p>By ChartPrime, under the MPL-2.0 licence. <a href="https://www.tradingview.com/script/pP2FhzAX-Zero-Lag-MA-Trend-Levels-ChartPrime/">Original script</a>.</p>
+<p><strong>Labels: COMPILED, VALUES VERIFIED, SIGNALS VERIFIED</strong></p>
+<table>
+<thead><tr><th>Dataset</th><th>Symbol</th><th>Timeframe</th><th>Bars</th><th>First bar</th><th>Last bar</th></tr></thead>
+<tbody><tr><td>D1</td><td>OANDA:EURUSD</td><td>H1</td><td>24,454</td><td>2023-01-01 23:00 UTC</td><td>2026-12-04 20:00 UTC</td></tr><tr><td>D2</td><td>BITSTAMP:BTCUSD</td><td>H4</td><td>21,759</td><td>2017-01-01 00:00 UTC</td><td>2026-12-06 12:00 UTC</td></tr></tbody>
+</table>
+<p><a href="01_zero_lag/customer-report.pdf">Report (PDF)</a> · <a href="01_zero_lag/customer-report.html">Report (web page)</a> · <a href="01_zero_lag/PB_01_zero_lag.mq5">MQL5 source</a> · <a href="01_zero_lag/LICENSE.txt">Licence</a></p>
+<h2>Support Resistance Channels</h2>
+<p>By LonesomeTheBlue, under the MPL-2.0 licence. <a href="https://www.tradingview.com/script/Ej53t8Wv-Support-Resistance-Channels/">Original script</a>.</p>
+<p><strong>Labels: COMPILED, VALUES VERIFIED, SIGNALS VERIFIED</strong></p>
+<table>
+<thead><tr><th>Dataset</th><th>Symbol</th><th>Timeframe</th><th>Bars</th><th>First bar</th><th>Last bar</th></tr></thead>
+<tbody><tr><td>D1</td><td>OANDA:EURUSD</td><td>H1</td><td>24,454</td><td>2023-01-01 23:00 UTC</td><td>2026-12-04 20:00 UTC</td></tr><tr><td>D2</td><td>BITSTAMP:BTCUSD</td><td>H4</td><td>21,759</td><td>2017-01-01 00:00 UTC</td><td>2026-12-06 12:00 UTC</td></tr></tbody>
+</table>
+<p><a href="02_sr_channels/customer-report.pdf">Report (PDF)</a> · <a href="02_sr_channels/customer-report.html">Report (web page)</a> · <a href="02_sr_channels/PB_02_sr_channels.mq5">MQL5 source</a> · <a href="02_sr_channels/LICENSE.txt">Licence</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parity report: Support Resistance Channels</title>
+<style>
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; color: #1b1b1b; margin: 0; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 24px; }
+h1 { font-size: 24px; margin: 0 0 12px; }
+h2 { font-size: 18px; margin: 28px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #cccccc; }
+h3 { font-size: 15px; margin: 20px 0 6px; }
+p, li { line-height: 20px; }
+table { border-collapse: collapse; margin: 8px 0 16px; }
+th, td { border: 1px solid #bbbbbb; padding: 4px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { font-family: Consolas, "Courier New", monospace; font-size: 12px; word-break: break-all; }
+a { color: #0b57a4; }
+@page { size: A4; margin: 12mm; }
+</style>
+</head>
+<body>
+<main>
+<h1>Parity report: Support Resistance Channels</h1>
+<p>PineBridge ran this MQL5 port and the original Pine Script on the same price bars and compared their outputs bar by bar. A deterministic comparator gave every verdict below.</p>
+<p>Report date: 2026-12-06 (UTC).</p>
+<h2>Result</h2>
+<p><strong>Final labels: COMPILED, VALUES VERIFIED, SIGNALS VERIFIED</strong></p>
+<p><strong>EXECUTION NOT VERIFIED</strong>: fills, spread, slippage, commission and profit are not certified.</p>
+<table>
+<thead><tr><th>Label</th><th>D1</th><th>D2</th><th>Final</th></tr></thead>
+<tbody><tr><td>COMPILED</td><td>earned</td><td>earned</td><td>yes</td></tr><tr><td>VALUES VERIFIED</td><td>earned</td><td>earned</td><td>yes</td></tr><tr><td>SIGNALS VERIFIED</td><td>earned</td><td>earned</td><td>yes</td></tr></tbody>
+</table>
+<h2>Delivered files</h2>
+<table>
+<thead><tr><th>File</th><th>SHA-256</th></tr></thead>
+<tbody><tr><td>PB_02_sr_channels.mq5</td><td><code>86360eb1b2af06e82d8427febe2b6fa2908899a0964b03d0696a69cae2c3cee0</code></td></tr></tbody>
+</table>
+<h2>Datasets</h2>
+<p>Both sides ran on the same bars. Only these facts about the data appear here; no prices. MT5 never closes an export's newest bar, so the checks cover one bar fewer.</p>
+<table>
+<thead><tr><th></th><th>D1</th><th>D2</th></tr></thead>
+<tbody><tr><td>Reference</td><td>TradingView chart export</td><td>TradingView chart export</td></tr><tr><td>Symbol</td><td>OANDA:EURUSD</td><td>BITSTAMP:BTCUSD</td></tr><tr><td>Timeframe</td><td>H1</td><td>H4</td></tr><tr><td>First bar</td><td>2023-01-01 23:00 UTC</td><td>2017-01-01 00:00 UTC</td></tr><tr><td>Last bar</td><td>2026-12-04 20:00 UTC</td><td>2026-12-06 12:00 UTC</td></tr><tr><td>Bars</td><td>24,454</td><td>21,759</td></tr><tr><td>Script inputs</td><td>defaults</td><td>defaults</td></tr><tr><td>Export SHA-256</td><td><code>c28c39ffed9233fd3c22d114380741120e64c0c0364b4e848d171933c741c4aa</code></td><td><code>a8ac435deacc46e3d39374c4800474627a940669f2342f9cb41c50bc91b6bfa5</code></td></tr></tbody>
+</table>
+<h2>Checks</h2>
+<h3>Values</h3>
+<p>The first 1500 bars of each dataset are warm-up and not compared. After them, a bar passes when |reference - MT5| &lt;= max(1e-08, 1e-09 x |reference|), and na must meet na.</p>
+<table>
+<thead><tr><th>Value</th><th>Dataset</th><th>Bars compared</th><th>Within tolerance</th><th>Largest difference</th></tr></thead>
+<tbody><tr><td>REF_sr0_hi</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr0_hi</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr0_lo</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr0_lo</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr1_hi</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr1_hi</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr1_lo</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr1_lo</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr2_hi</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr2_hi</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr2_lo</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr2_lo</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr3_hi</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr3_hi</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr3_lo</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr3_lo</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr4_hi</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr4_hi</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr4_lo</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr4_lo</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr5_hi</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr5_hi</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr5_lo</td><td>D1</td><td>22,953</td><td>100%</td><td>0.00e+00</td></tr><tr><td>REF_sr5_lo</td><td>D2</td><td>20,258</td><td>100%</td><td>0.00e+00</td></tr></tbody>
+</table>
+<h3>Signals</h3>
+<p>Every bar is compared. Off by one bar: a signal one bar early or late. Tie: the two values that decide the signal were equal within the tolerance, so floating-point rounding decided it; ties are reported and don't fail the check.</p>
+<table>
+<thead><tr><th>Signal</th><th>Dataset</th><th>Reference</th><th>MT5</th><th>Same bar</th><th>Off by one bar</th><th>Tie</th><th>Missing</th><th>Extra</th></tr></thead>
+<tbody><tr><td>REF_SIG_res_broken</td><td>D1</td><td>1491</td><td>1491</td><td>1491</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>REF_SIG_res_broken</td><td>D2</td><td>1313</td><td>1313</td><td>1313</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>REF_SIG_sup_broken</td><td>D1</td><td>1484</td><td>1484</td><td>1484</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>REF_SIG_sup_broken</td><td>D2</td><td>1240</td><td>1240</td><td>1240</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody>
+</table>
+<h2>Scope</h2>
+<p>Verified on both datasets:</p>
+<ul>
+<li>The MQL5 file compiles in MetaEditor with 0 errors and 0 warnings.</li>
+<li>The values REF_sr0_hi, REF_sr0_lo, REF_sr1_hi, REF_sr1_lo, REF_sr2_hi, REF_sr2_lo, REF_sr3_hi, REF_sr3_lo, REF_sr4_hi, REF_sr4_lo, REF_sr5_hi, REF_sr5_lo match the reference on every bar after the warm-up, within the tolerance above.</li>
+<li>The signals REF_SIG_res_broken, REF_SIG_sup_broken fire on the same bars as in the reference.</li>
+</ul>
+<p>Not verified:</p>
+<ul>
+<li>EXECUTION NOT VERIFIED: fills, spread, slippage, commission and profit.</li>
+<li>Anything not named above, including drawings, fills, shapes, tables, alerts and how plotted lines look.</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li>The support and resistance channels are certified as values: the top and bottom of each of the six channels the script shows at its default inputs (REF_sr0_hi to REF_sr5_lo, strongest first, 0 where the script holds no channel). The script keeps them in an array and draws them as boxes; the boxes are not drawn in MT5.</li>
+<li>Resistance Broken and Support Broken are certified as signals (REF_SIG_res_broken, REF_SIG_sup_broken). The script shows them only as optional triangles and alert conditions, which are not part of the port.</li>
+<li>The two optional moving averages (off by default) are drawn as best effort and are not certified. The pivot labels, the triangles and the alert conditions are not drawn.</li>
+</ul>
+</main>
+</body>
+</html>
