@@ -16,7 +16,8 @@ th, td { border: 1px solid #bbbbbb; padding: 4px 8px; text-align: left; vertical
 th { background: #f0f0f0; }
 code { font-family: Consolas, "Courier New", monospace; font-size: 12px; word-break: break-all; }
 a { color: #0b57a4; }
-img { max-width: 100%; border: 1px solid #cccccc; }
+img { max-width: 100%; max-height: 320px; border: 1px solid #cccccc; }
+h1, h2, h3, p:has(+ p > img) { break-after: avoid; }
 @page { size: A4; margin: 12mm; }
 </style>
 </head>
